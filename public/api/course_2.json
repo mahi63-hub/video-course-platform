@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "title": "Advanced CSS Techniques",
+  "description": "Master advanced CSS concepts to build responsive, modern, and visually rich web interfaces.",
+  "instructor": "John Smith",
+  "type": "css",
+  "lessons": [
+    {
+      "id": 201,
+      "title": "Flexbox Deep Dive",
+      "duration": "10:15",
+      "video_url": "/videos/css_lesson_1.mp4"
+    },
+    {
+      "id": 202,
+      "title": "CSS Grid Layout",
+      "duration": "14:40",
+      "video_url": "/videos/css_lesson_2.mp4"
+    }
+  ]
+}
